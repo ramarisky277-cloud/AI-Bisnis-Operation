@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AIBO — Business Setup &amp; AI Auto-Configuration</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ══════════════════════════════════════════════════════════
+       HEADER  (tinggi 79px, padding h 76px)
+  ══════════════════════════════════════════════════════════ -->
+  <header class="header">
+    <div class="header-brand">
+      <img class="header-logo" src="komponen/logo-aibo.svg" alt="AIBO" width="34" height="34" />
+      <span class="header-wordmark">AIBO</span>
+      <div class="header-divider"></div>
+      <span class="header-workspace">Workspace setup</span>
+    </div>
+
+    <button class="btn-bantuan" type="button">
+      <!-- ikon lingkaran tanda tanya -->
+      <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true">
+        <circle cx="7" cy="7" r="6.5" stroke="#141d28" stroke-width="1"/>
+        <path d="M5.25 5.25a1.75 1.75 0 1 1 2.333 1.653C7.167 7.25 7 7.667 7 8.25" stroke="#141d28" stroke-width="1.1" stroke-linecap="round"/>
+        <circle cx="7" cy="10" r="0.65" fill="#141d28"/>
+      </svg>
+      Bantuan
+    </button>
+  </header>
+
+  <!-- ══════════════════════════════════════════════════════════
+       HEADING  (padding-top 20px, h 76px)
+  ══════════════════════════════════════════════════════════ -->
+  <section class="heading">
+    <div class="eyebrow">
+      <div class="eyebrow-dot"></div>
+      <span class="eyebrow-text">Onboarding Workspace</span>
+    </div>
+    <h1 class="heading-h1">Business Setup &amp; AI Auto-Configuration</h1>
+    <p class="heading-subtitle">Langkah awal agar AI AIBO memahami operasional tokomu dan membuat database otomatis</p>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════════
+       STEPPER  (kartu h 64px)
+  ══════════════════════════════════════════════════════════ -->
+  <div class="stepper-zone">
+    <div class="stepper-card">
+
+      <!-- Step 1 — aktif -->
+      <div class="step-item is-active">
+        <div class="step-circle is-active">1</div>
+        <div class="step-info">
+          <span class="step-title is-active">Business Information</span>
+          <span class="step-subtitle is-active">Informasi bisnis</span>
+        </div>
+      </div>
+      <div class="step-connector is-done"></div>
+
+      <!-- Step 2 -->
+      <div class="step-item">
+        <div class="step-circle is-upcoming">2</div>
+        <div class="step-info">
+          <span class="step-title is-upcoming">Business Data &amp; Import</span>
+          <span class="step-subtitle is-upcoming">Sumber data</span>
+        </div>
+      </div>
+      <div class="step-connector is-done"></div>
+
+      <!-- Step 3 -->
+      <div class="step-item">
+        <div class="step-circle is-upcoming">3</div>
+        <div class="step-info">
+          <span class="step-title is-upcoming">AI Learning &amp; Business Profiling</span>
+          <span class="step-subtitle is-upcoming">Profiling otomatis</span>
+        </div>
+      </div>
+      <div class="step-connector is-pending"></div>
+
+      <!-- Step 4 — Finished -->
+      <div class="step-item">
+        <div class="step-circle is-finished">4</div>
+        <div class="step-info">
+          <span class="step-title is-finished">Finished</span>
+          <span class="step-subtitle is-finished">Selesai</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- ══════════════════════════════════════════════════════════
+       CONTENT AREA  (2 kolom: 527 + 1015)
+  ══════════════════════════════════════════════════════════ -->
+  <div class="content-area">
+
+    <!-- ── PANEL KIRI: ASISTEN AI ── -->
+    <div class="panel-asisten">
+
+      <!-- Header gelap -->
+      <div class="asisten-header">
+
+        <!-- Dekorasi orbit (SVG) -->
+        <div class="orbit-wrap" aria-hidden="true">
+          <svg width="210" height="210" viewBox="0 0 210 210" fill="none">
+            <circle cx="105" cy="105" r="38"  stroke="rgba(117,214,217,0.38)" stroke-width="1"/>
+            <circle cx="105" cy="105" r="62"  stroke="rgba(117,214,217,0.38)" stroke-width="1"/>
+            <circle cx="105" cy="105" r="86"  stroke="rgba(117,214,217,0.38)" stroke-width="1"/>
+            <circle cx="105" cy="105" r="110" stroke="rgba(117,214,217,0.38)" stroke-width="1"/>
+            <!-- sparkle besar -->
+            <path d="M105 90 L108 102 L120 105 L108 108 L105 120 L102 108 L90 105 L102 102 Z" fill="white" opacity="0.9"/>
+            <!-- sparkle kecil -->
+            <path d="M70 68 L71.5 72.5 L76 74 L71.5 75.5 L70 80 L68.5 75.5 L64 74 L68.5 72.5 Z" fill="white" opacity="0.55"/>
+            <path d="M140 130 L141 133 L144 134 L141 135 L140 138 L139 135 L136 134 L139 133 Z" fill="white" opacity="0.45"/>
+          </svg>
+        </div>
+
+        <!-- Badge -->
+        <div class="asisten-badge">
+          <svg width="10" height="10" viewBox="0 0 10 10" fill="none" aria-hidden="true">
+            <path d="M5 1L6.1 4.1L9.3 5L6.1 5.9L5 9L3.9 5.9L0.7 5L3.9 4.1Z" fill="white"/>
+          </svg>
+          <span class="asisten-badge-text">Panduan Interaktif</span>
+        </div>
+
+        <!-- Identitas asisten -->
+        <div class="asisten-identity">
+          <div class="asisten-avatar" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 22 22" fill="none">
+              <path d="M11 2L13 8L19 10L13 12L11 18L9 12L3 10L9 8Z" fill="white" opacity="0.9"/>
+              <path d="M17.5 14L18.4 16.6L21 17.5L18.4 18.4L17.5 21L16.6 18.4L14 17.5L16.6 16.6Z" fill="white" opacity="0.55"/>
+            </svg>
+          </div>
+          <div>
+            <div class="asisten-name">AI AIBO Assistant</div>
+            <div class="asisten-presence">
+              <div class="presence-dot"></div>
+              <span class="presence-text">Online · Siap membantu</span>
+            </div>
+          </div>
+        </div>
+
+      </div><!-- /asisten-header -->
+
+      <!-- Body chat -->
+      <div class="asisten-body">
+
+        <div class="asisten-label-row">
+          <span class="asisten-label">Asisten Onboarding</span>
+          <span class="asisten-meta">Baru saja</span>
+        </div>
+
+        <div class="chat-bubble">
+          <b>Halo Keyy!</b> Mari siapkan AI AIBO sesuai kebutuhan bisnismu. AI akan melakukan
+          <b>Business Profiling</b> &amp; membuat <b>struktur database otomatis</b> secara instan
+          agar pas dengan operasional tokomu.
+        </div>
+
+        <div class="db-info-box">
+          <div class="db-icon-box" aria-hidden="true">
+            <!-- ikon database -->
+            <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
+              <ellipse cx="7" cy="3.5" rx="4.5" ry="1.8" stroke="#004964" stroke-width="1.1"/>
+              <path d="M2.5 3.5V7c0 1 2.01 1.8 4.5 1.8S11.5 8 11.5 7V3.5" stroke="#004964" stroke-width="1.1"/>
+              <path d="M2.5 7v3.5c0 1 2.01 1.8 4.5 1.8s4.5-.8 4.5-1.8V7" stroke="#004964" stroke-width="1.1"/>
+            </svg>
+          </div>
+          <div>
+            <div class="db-info-title">Universal DB System:</div>
+            <div class="db-info-desc">AI otomatis mendesain tabel sesuai jenis usaha Anda.</div>
+          </div>
+        </div>
+
+        <div class="quick-chip">
+          <svg width="11" height="11" viewBox="0 0 11 11" fill="none" aria-hidden="true">
+            <path d="M5.5 1L6.5 4.1L9.7 5L6.5 5.9L5.5 9L4.5 5.9L1.3 5L4.5 4.1Z" fill="#004964"/>
+          </svg>
+          <span class="quick-chip-text">Apa itu Business Profiling?</span>
+        </div>
+
+        <div class="chat-input-wrap">
+          <input class="chat-input" type="text" placeholder="Tulis pertanyaan untuk AI AIBO…" />
+          <button class="btn-send" type="button" aria-label="Kirim pesan">
+            <svg width="13" height="13" viewBox="0 0 13 13" fill="none" aria-hidden="true">
+              <path d="M1.5 6.5L11.5 2L7.5 6.5L11.5 11L1.5 6.5Z" fill="#004964"/>
+            </svg>
+          </button>
+        </div>
+
+      </div><!-- /asisten-body -->
+    </div><!-- /panel-asisten -->
+
+    <!-- ── PANEL KANAN: FORM ── -->
+    <div class="panel-form">
+      <div class="form-inner">
+
+        <!-- 01 Business Information -->
+        <div class="section-header">
+          <div class="section-num">01</div>
+          <span class="section-title">Business Information</span>
+        </div>
+
+        <div class="biz-info-grid">
+          <div class="field-group">
+            <label class="field-label" for="nama-toko">Nama Toko</label>
+            <input class="field-input" id="nama-toko" type="text" value="Kopi &amp; Bakery" />
+          </div>
+          <div class="field-group">
+            <label class="field-label" for="jenis-usaha">Jenis Usaha</label>
+            <div class="field-select-wrap">
+              <select class="field-input" id="jenis-usaha">
+                <option>F&amp;B / Kafe &amp; Bakery</option>
+                <option>Retail</option>
+                <option>Jasa</option>
+              </select>
+            </div>
+          </div>
+          <div class="field-group">
+            <label class="field-label" for="lama-bisnis">Lama Bisnis</label>
+            <div class="field-select-wrap">
+              <select class="field-input" id="lama-bisnis">
+                <option>1-2 Tahun</option>
+                <option>&lt; 1 Tahun</option>
+                <option>3-5 Tahun</option>
+                <option>&gt; 5 Tahun</option>
+              </select>
+            </div>
+          </div>
+          <div class="field-group">
+            <label class="field-label" for="jumlah-karyawan">Jumlah Karyawan</label>
+            <div class="field-select-wrap">
+              <select class="field-input" id="jumlah-karyawan">
+                <option>4 Orang</option>
+                <option>1-3 Orang</option>
+                <option>5-10 Orang</option>
+                <option>&gt; 10 Orang</option>
+              </select>
+            </div>
+          </div>
+        </div>
+
+        <div class="section-divider"></div>
+
+        <!-- 02 Business Data -->
+        <div class="section-header">
+          <div class="section-num">02</div>
+          <span class="section-title">Business Data</span>
+        </div>
+
+        <div class="biz-data-cards">
+
+          <!-- Kartu aktif -->
+          <div class="option-card is-active">
+            <div class="option-card-header">
+              <div class="option-card-left">
+                <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true">
+                  <rect x="1.5" y="0.5" width="11" height="13" rx="1.5" stroke="#004964" stroke-width="1.1"/>
+                  <path d="M4 5h6M4 7.5h6M4 10h3.5" stroke="#004964" stroke-width="1" stroke-linecap="round"/>
+                </svg>
+                <span class="option-title">Import Spreadsheet (.xlsx / .csv)</span>
+              </div>
+              <div class="radio-btn is-selected">
+                <div class="radio-dot"></div>
+              </div>
+            </div>
+            <p class="option-desc">Unggah data penjualan 30 hari terakhir agar AI langsung melakukan Business Profiling.</p>
+            <div class="upload-row">
+              <svg width="13" height="13" viewBox="0 0 13 13" fill="none" aria-hidden="true">
+                <rect x="1" y="0.5" width="11" height="12" rx="1.5" stroke="#004964" stroke-width="1"/>
+                <path d="M3.5 5h6M3.5 7h6M3.5 9h4" stroke="#004964" stroke-width="1" stroke-linecap="round"/>
+              </svg>
+              <span class="upload-filename">sales_30days.xlsx (32.4 KB)</span>
+              <span class="upload-status">· Berhasil diunggah</span>
+              <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true">
+                <circle cx="7" cy="7" r="5.5" fill="#057b96" opacity="0.15"/>
+                <path d="M4.5 7l2 2.5L9.5 4.5" stroke="#057b96" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+          </div>
+
+          <!-- Kartu tidak aktif -->
+          <div class="option-card">
+            <div class="option-card-header">
+              <div class="option-card-left">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <rect x="1" y="6" width="14" height="9" rx="1.5" stroke="#535b64" stroke-width="1.1"/>
+                  <path d="M5 6V5a3 3 0 016 0v1" stroke="#535b64" stroke-width="1.1" stroke-linecap="round"/>
+                  <circle cx="8" cy="10.5" r="1.2" fill="#535b64"/>
+                </svg>
+                <span class="option-title">Mulai Bisnis Baru</span>
+              </div>
+              <div class="radio-btn"></div>
+            </div>
+            <p class="option-desc">Mulai dari awal, AI akan mempelajari bisnis bertahap lewat transaksi Kasir.</p>
+          </div>
+
+        </div><!-- /biz-data-cards -->
+
+        <div class="section-divider"></div>
+
+        <!-- 03 AI Learning & Business Profiling Status -->
+        <div class="section-03-header">
+          <div class="section-num">03</div>
+          <span class="section-title">AI Learning &amp; Business Profiling Status</span>
+          <div class="pill-status">
+            <div class="pill-dot"></div>
+            <span class="pill-text">Skema terdeteksi</span>
+          </div>
+        </div>
+
+        <div class="status-box">
+          <div class="status-box-top">
+            <div class="status-icon-box" aria-hidden="true">
+              <svg width="13" height="13" viewBox="0 0 13 13" fill="none">
+                <path d="M6.5 1L7.8 4.9L11.8 6L7.8 7.1L6.5 11L5.2 7.1L1.2 6L5.2 4.9Z" fill="#004964"/>
+              </svg>
+            </div>
+            <div>
+              <p class="status-text">AI melakukan Business Profiling berdasarkan data transaksi 30 hari terakhir.</p>
+              <p class="status-caption">Skema tabel yang dibuat otomatis:</p>
+            </div>
+          </div>
+          <div class="table-chips">
+            <span class="table-chip">products</span>
+            <span class="table-chip">ingredients_inventory</span>
+            <span class="table-chip">supplier_orders</span>
+            <span class="table-chip">sales_transactions</span>
+            <span class="table-chip">daily_briefing</span>
+          </div>
+        </div>
+
+      </div><!-- /form-inner -->
+    </div><!-- /panel-form -->
+
+  </div><!-- /content-area -->
+
+  <!-- ══════════════════════════════════════════════════════════
+       FOOTER  (h 92px, padding h 76px)
+  ══════════════════════════════════════════════════════════ -->
+  <footer class="footer">
+    <div class="footer-privacy">
+      <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+        <rect x="2.5" y="7" width="11" height="8" rx="2" stroke="#004964" stroke-width="1.2"/>
+        <path d="M5 7V5.5a3 3 0 016 0V7" stroke="#004964" stroke-width="1.2" stroke-linecap="round"/>
+        <circle cx="8" cy="11" r="1.2" fill="#004964"/>
+      </svg>
+      <span class="footer-privacy-text">Data hanya digunakan untuk menyiapkan workspace ini.</span>
+    </div>
+
+    <div class="footer-actions">
+      <button class="btn-secondary" type="button">
+        <svg width="15" height="15" viewBox="0 0 15 15" fill="none" aria-hidden="true">
+          <path d="M2 2h11a1 1 0 011 1v7a1 1 0 01-1 1H5.5l-3.5 3V3a1 1 0 011-1z" stroke="#004964" stroke-width="1.2" stroke-linejoin="round"/>
+        </svg>
+        Konsultasi via AI Chatbot
+      </button>
+
+      <button class="btn-primary" type="button">
+        Generate AI Database &amp; Mulai
+        <svg width="15" height="15" viewBox="0 0 15 15" fill="none" aria-hidden="true">
+          <path d="M2.5 7.5h10M9 3.5l4 4-4 4" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </button>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
